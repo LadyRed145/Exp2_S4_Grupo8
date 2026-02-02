@@ -1,0 +1,19 @@
+SHOW USER;
+--------------------------------------------------------------------------------
+--(===> USUARIO ADMIN <===)--
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+--(===> EN CASO DE ERROR/LIMPIEZA <===)--
+--------------------------------------------------------------------------------
+DROP USER PRY2206_S4 CASCADE;
+-------------------------------------------------------------------------------- 
+--(===> CREACION DE USUARIO <===)--
+--------------------------------------------------------------------------------
+CREATE USER PRY2206_P4 IDENTIFIED BY "PRY2206.practica_4"
+DEFAULT TABLESPACE "DATA"
+TEMPORARY TABLESPACE "TEMP";
+ALTER USER PRY2206_P4  QUOTA UNLIMITED ON DATA;
+GRANT CREATE SESSION TO PRY2206_P4;
+GRANT "RESOURCE" TO PRY2206_P4;
+ALTER USER PRY2206_P4 DEFAULT ROLE "RESOURCE";
